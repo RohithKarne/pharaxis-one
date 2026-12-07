@@ -46,9 +46,9 @@
     "ws": "^8.22.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.65.2",
     "@types/geoip-lite": "^1.4.4",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "jest": "^30.3.0",
     "nodemon": "^3.0.3",
     "supertest": "^7.3.2"
